@@ -1,0 +1,8 @@
+
+{{- if .Values.initialRules.init }}
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: default-rules
+data: {{- tpl (.Files.Glob "files/rules/rules.yaml").AsConfig . | nindent 2 }}
+{{- end -}}

@@ -1,0 +1,7 @@
+
+.idea
+.vscode
+api/boilerplate
+build/
+deployments/alerting-monitor/Chart.lock
+deployments/alerting-monitor/charts/
